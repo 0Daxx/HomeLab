@@ -127,6 +127,24 @@ Note: You can use the '--fixed-strings' option to search for a literal string in
 
 
 
+# VIM / NVIM 
 
 
+
+### nvim 
+0 -> start of sentence , 
+$ -> end of sentence 
+gg -> start , 
+G -> end 
+
+
+Ctr + /  : terminal 
+
+
+### Task 1 : notes scattered around different files , gather into 1 
+
+Sol : use tmux to open multiple files in single screen 
+2. copy using 
+
+` shift + v : to start selecting and then x to cut and paste  `
 
