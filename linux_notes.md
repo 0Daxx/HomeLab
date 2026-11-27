@@ -24,7 +24,7 @@ https://www.geeksforgeeks.org/linux-unix/command-to-check-ip-address-in-linux/
 ` hostname -i  `
 
 
-- Ip address : 192.168.122.203 
+- Ip address : 
 
 
 ## TASK 2 : Copy ip address from virtual machine to here 
