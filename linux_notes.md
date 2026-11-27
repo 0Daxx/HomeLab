@@ -111,7 +111,9 @@ Note: You can use the '--fixed-strings' option to search for a literal string in
  you can also use the '--glob' option to match on a glob pattern``` 
 
 
-
+Sol : 
+- error is cuz it doesnt have specified the directory to look into 
+- correct command : `fd -t f '*Handy*`
 
 
 
