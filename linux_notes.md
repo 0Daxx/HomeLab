@@ -148,3 +148,70 @@ Sol : use tmux to open multiple files in single screen
 
 ` shift + v : to start selecting and then x to cut and paste  `
 
+
+## task : Append a file content to another 
+- ` echo "hello from file 1"  >>  `
+- `echo file.txt >> file2.txt `
+- it just write "file.txt" at the end of file2.txt 
+
+Sol : 
+- https://stackoverflow.com/questions/4969641/how-to-append-one-file-to-another-in-linux-from-the-shell
+- `cat file1 file2  >> file3 `
+
+
+- 2026-10-28 14:26 
+### search / Delete empty files  
+
+` fd -te -tf             
+README.md
+chroma_db/c3fd2db3-a2d0-44b2-bfa1-fba216939550/link_lists.bin
+src/__init__.py
+src/embeddings/__init__.py
+src/ingestion/__init__.py
+src/llm/__init__.py
+src/llm/provider.py
+src/storage/__init__.py
+src/utils/__init__.py
+(easynote) ➜  EasyNote git:(main) ✗ rm $(fd -te -tf )     `
+
+
+- 2026-10-02 09:41 (change default scripting )
+
+command:
+
+sudo chsh -s $(which zsh) $USER
+
+The command above is chsh -s, or "change shell". We are running it in sudo mode for elevated permissions, and we pass it two arguments:
+
+    $(which zsh) - The shell we want to use as the default
+    $USER - The user whose default shell we are changing, ie. - you.
+
+After running this command, the next time you start a new terminal session you will see Zsh! To confirm, you can run:
+
+echo $SHELL
+
+2026-09-11 15:30 
+- typed something that caused output of less to get into irreversible stage and displaying the content and at the end "Waiting for data or something"
+
+
+
+2026-08-05 16:14 
+- to access (tabs)/  folder i need to write  \(tabs\)/  
+
+2026-08-16 08:43
+####  moving files into folder 
+
+
+mv "*pdf*" mydocs mv: cannot stat '*pdf*': No such file or directory 
+
+
+- clean download folder by
+  -- moving .png file with names patter 'Screenshot dsfdsvfdvfegr34 4r.png' into memes/
+  -- move docx/pdf into mydocs/
+- condition 
+  - memes folder might not exists , Or it does and might have some png files whose naming hasnt done to pattern "memes$(num).png"
+
+
+
+
+
