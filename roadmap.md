@@ -12,8 +12,10 @@
 1. Terminal Knowledge 
 
   1. Bash Scripting 
+  - resource : YSAP youtube playlist 63 videos 
+  - Write scripts  
   2. Editors 
-      - Vim 
+      - Vim  
       - Nano 
 
   3. Terminal Knowledge 
@@ -22,8 +24,31 @@
   - Network tools 
   - Text manipulation 
 
+  4. tmux 
+  
+
+### Practice 
+- Daily use tools vim , tmux , 
+- 3 times installing arch linux on a VM (take help , watch installation guide , document everything )
+- next step of installing 
+- GOAL : learn trouble shooting by Daily driving Arch linux for over 6 months 
+- Over the wire 30 levels linux 
+
+### TEST : 
+- install Arch linux without AI or installation guide and document each step , Explain Each things , what package install , WHY , what does it do , alternate package  
+- Over the wire linux levels 
+
+
 ## 3 Version Control system 
 - Git 
+
+RESOURCE : 
+- lecture : boot.dev git 4 hour lecture 
+
+### Practice 
+- daily use github 
+- Some websites to practice git 
+
 
 
 ## 4 VCS hosting 
@@ -33,6 +58,11 @@
 
 ## 5 containers 
 - Docker 
+
+### Practice 
+
+
+### Test 
 
 
 ## 6 What is X and how to setup X 
@@ -98,3 +128,11 @@
 ## 
 
 
+
+
+- Practice websites : sad servers , Labex , 
+- roadmap.sh for getting what topics to study in a tool or projects in roadmap like devop , linux , kubernetes 
+- https://github.com/kelseyhightower/kubernetes-the-hard-way
+
+
+- BOOK : https://github.com/geerlingguy/ansible-for-devops   
