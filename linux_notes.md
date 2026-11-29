@@ -214,6 +214,13 @@ mv "*pdf*" mydocs mv: cannot stat '*pdf*': No such file or directory
   - memes folder might not exists , Or it does and might have some png files whose naming hasnt done to pattern "memes$(num).png"
 
 
+## Task : find the iso file 
+
+~![nov29_linux_find](./images/nov29_linux_find.png)
+
+- Whats wrong in the commands , Why it couldnt find the file 
+
+- Why the error at the end in last 2 commands 
 
 
 
