@@ -1,4 +1,0 @@
-
-winget install Ablaze.Floorp 
-
-winget install git.git
