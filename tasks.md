@@ -12,8 +12,15 @@ Install flatpak flathub ,
 sudo dnf install nvim 
 
 5. Install lazyvim , git , tree , Vs code , vscodium , Zen , floorp , brave , virtual machine ,
+ - Install zsh , oh my zsh 
+    `sudo dnf install `
+    ` sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" `
+ - install lazyvim
+    git clone https://github.com/LazyVim/starter ~/.config/nvim 
+    rm -rf ~/.config/nvim/.git
+ 
+
+6. Setup filesystem
 
 
 
-
-6. Setup filesystem 
