@@ -1,4 +1,4 @@
 
 .password
 # skip private folder entirely 
-Private/**
+private/**
