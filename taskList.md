@@ -13,7 +13,7 @@ sudo dnf install nvim
 
 5. Install lazyvim , git , tree , Vs code , vscodium , Zen , floorp , brave , virtual machine ,
  - Install zsh , oh my zsh 
-    `sudo dnf install `
+    `sudo dnf install zsh`
     ` sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" `
  - install lazyvim
     git clone https://github.com/LazyVim/starter ~/.config/nvim 
@@ -23,4 +23,6 @@ sudo dnf install nvim
 6. Setup filesystem
 
 
-
+7. When ssh into my laptop , i noticed the address has changed 
+  - 192.168.0.102 was the old one 
+  - currently it was : 192.168.0.103 
