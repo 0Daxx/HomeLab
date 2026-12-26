@@ -13,5 +13,4 @@
 - just blueprint of all the needed dependency required for an application 
 ## Docker hub : 
 
-
-## 
+ 
