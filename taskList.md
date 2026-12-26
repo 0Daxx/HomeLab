@@ -1,4 +1,17 @@
 ## TASK 
+- TASK : i have taken an SS from my local machine of the error occured on the terminal on the server where i am ssh into So how do i send the photo from local machine to the Server . Goal is to document the error
+    - Solution : i can git push the image from local machine instead of first pasting it onto server And then git pushing from server 
+
+
+- Task : On my mac i am ssh into linux laptop / Server . So i want to copy the error in text  , How do i copy the error 
+
+
+### Task : 
+- add multiple github account on same device and configure them. 
+
+
+
+
 7. When ssh into my laptop , i noticed the address has changed 
   - 192.168.0.102 was the old one 
   - currently it was : 192.168.0.103 
@@ -36,3 +49,4 @@ Install flatpak flathub ,
  
 
 6. Setup filesystem
+ 
