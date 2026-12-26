@@ -1,3 +1,18 @@
+## TASK 
+7. When ssh into my laptop , i noticed the address has changed 
+  - 192.168.0.102 was the old one 
+  - currently it was : 192.168.0.103 
+  - Solution : Write a script to check the current local IP address of the server ( laptop )
+
+8. required to create tmux session again and again since i have to shut down the server in the night 
+- So what to do so i dont have to create a new tmux session on server 
+-
+
+
+
+## DONE 
+
+
 1. Install Update
 sudo dnf install udpate 
 
@@ -9,7 +24,7 @@ Install flatpak flathub ,
 
 
 4. install nvim 
-sudo dnf install nvim 
+`sudo dnf install nvim` 
 
 5. Install lazyvim , git , tree , Vs code , vscodium , Zen , floorp , brave , virtual machine ,
  - Install zsh , oh my zsh 
@@ -21,8 +36,3 @@ sudo dnf install nvim
  
 
 6. Setup filesystem
-
-
-7. When ssh into my laptop , i noticed the address has changed 
-  - 192.168.0.102 was the old one 
-  - currently it was : 192.168.0.103 
