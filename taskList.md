@@ -6,10 +6,19 @@
 - Task : On my mac i am ssh into linux laptop / Server . So i want to copy the error in text  , How do i copy the error 
 
 
-### Task : 
+## Docker 
+Todo : 
+
+
+## Github : 
+Todo : 
+
+### Task 3  : 
 - add multiple github account on same device and configure them. 
+### Task 4 : 
 
 
+## Linux 
 
 
 7. When ssh into my laptop , i noticed the address has changed 
