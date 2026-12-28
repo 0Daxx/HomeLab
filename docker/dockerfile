@@ -1,7 +1,8 @@
 
-FROM alpine:3.14
-RUN apk add --nocache cowsay perl 
-ENV LANG C.UTF-8
-ENTRYPOINT ["/usr/games/cowsay"]
+FROM alpine:3.02
+RUN apk add --no-cache cowsay perl 
+ENV LANG=C.UTF-8
+ENTRYPOINT ["/usr/bin/cowsay"]
+
 
 
