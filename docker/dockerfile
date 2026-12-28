@@ -1,0 +1,7 @@
+
+FROM alpine:3.14
+RUN apk add --nocache cowsay perl 
+ENV LANG C.UTF-8
+ENTRYPOINT ["/usr/games/cowsay"]
+
+
